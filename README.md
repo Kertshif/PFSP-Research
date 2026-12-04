@@ -64,6 +64,7 @@ where \(p_{ij}\) denotes the processing time of job \(i\) on machine \(j\).
 These benchmark instances support experimental analysis of:
 
 - Makespan minimisation.
+- total flow time minimisation.
 - Scheduling algorithm performance.
 - Computational time comparison.
 - Solution quality evaluation.
